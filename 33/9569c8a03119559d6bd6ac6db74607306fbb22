@@ -1,0 +1,20 @@
+.gitignore
+  h_15504845cc6f56 1-2
+README.md
+  h_15504845cc6f56 1-21
+test_train_transfer.py
+  h_15504845cc6f56 1-83
+train_transfer.py
+  h_15504845cc6f56 1-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "339569c8a03119559d6bd6ac6db74607306fbb22",
+  "prompts": {},
+  "humans": {
+    "h_15504845cc6f56": {
+      "author": "sunnylovelife <602546990@qq.com>"
+    }
+  }
+}
